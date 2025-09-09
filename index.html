@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELLO WORLD - Newspaper</title>
+    <!-- linking external CSS file instead of inline styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="top-bar">
+                <div>☰ MORE</div>
+                <div>📅 Friday, 5 January 2024</div>
+                <div>🔍 SEARCH</div>
+            </div>
+            
+            <div class="logo-section">
+                <h1>HELLO WORLD</h1>
+                <p>NEWSPAPER | MAGAZINE | PUBLISHERS</p>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">LAYOUT</a></li>
+                    <li><a href="#">NEWS</a></li>
+                    <li><a href="#">ECONOMY</a></li>
+                    <li><a href="#">ENTERTAINMENT</a></li>
+                    <li><a href="#">JOBS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="featured-articles">
+            <article class="article-card">
+                <img src="/placeholder.svg?height=80&width=150" alt="City">
+                <h3>Lorem ipsum dui sollicitudin</h3>
+                <div class="article-meta">5 MIN READ • 10 VIEWS</div>
+            </article>
+            <article class="article-card">
+                <img src="/placeholder.svg?height=80&width=150" alt="Portrait">
+                <h3>Ut enim ad minim veniam</h3>
+                <div class="article-meta">3 MIN READ • 15 VIEWS</div>
+            </article>
+            <article class="article-card">
+                <img src="/placeholder.svg?height=80&width=150" alt="Street">
+                <h3>Quis nostrud exercitation</h3>
+                <div class="article-meta">4 MIN READ • 8 VIEWS</div>
+            </article>
+            <article class="article-card">
+                <img src="/placeholder.svg?height=80&width=150" alt="Woman">
+                <h3>At vero eos et accusamus</h3>
+                <div class="article-meta">6 MIN READ • 12 VIEWS</div>
+            </article>
+        </div>
+
+        <div class="main-content">
+            <div class="content-area">
+                <article class="hero-article">
+                    <img src="/placeholder.svg?height=400&width=600" alt="Featured Article">
+                    <h2>Lorem ipsum dui sollicitudin praesent ut mollis primis eros torquent fames</h2>
+                    <div class="author-info">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Author" class="author-avatar">
+                        <div>
+                            <strong>Steven Job</strong><br>
+                            <small>5 MIN READ</small>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </article>
+
+                <section class="recent-posts">
+                    <h3>~~~ RECENT POSTS ~~~</h3>
+                    
+                    <article class="post-item">
+                        <img src="/placeholder.svg?height=80&width=80" alt="Post">
+                        <div class="post-content">
+                            <h4>Magna aliqua ut enim ad minim veniam</h4>
+                            <div class="meta">STEVEN JOB • POLITICS NEWS • 18 JAN 2024</div>
+                        </div>
+                    </article>
+
+                    <article class="post-item">
+                        <img src="/placeholder.svg?height=80&width=80" alt="Post">
+                        <div class="post-content">
+                            <h4>Lettraset sheets containing Lorem Ipsum passages, and more recently</h4>
+                            <div class="meta">STEVEN JOB • POLITICS NEWS • 18 JAN 2024</div>
+                        </div>
+                    </article>
+
+                    <article class="post-item">
+                        <img src="/placeholder.svg?height=80&width=80" alt="Post">
+                        <div class="post-content">
+                            <h4>There are many variations of passages of Lorem Ipsum available</h4>
+                            <div class="meta">STEVEN JOB • POLITICS NEWS • 18 JAN 2024</div>
+                        </div>
+                    </article>
+
+                    <article class="post-item">
+                        <img src="/placeholder.svg?height=80&width=80" alt="Post">
+                        <div class="post-content">
+                            <h4>It uses a dictionary of over 200 Latin words, combined</h4>
+                            <div class="meta">STEVEN JOB • POLITICS NEWS • 18 JAN 2024</div>
+                        </div>
+                    </article>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <section class="sidebar-section">
+                    <h3>● POPULAR ARTICLES</h3>
+                    <ol class="popular-list">
+                        <li>
+                            <span class="popular-number">1.</span>
+                            <img src="/placeholder.svg?height=60&width=60" alt="Popular">
+                            <div class="popular-content">
+                                <h4>Ut enim ad minim veniam, quis nostrud</h4>
+                                <div class="meta">5 DAYS AGO • 245 VIEWS</div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="popular-number">2.</span>
+                            <img src="/placeholder.svg?height=60&width=60" alt="Popular">
+                            <div class="popular-content">
+                                <h4>Curabitur blandit tempor lorem</h4>
+                                <div class="meta">3 DAYS AGO • 189 VIEWS</div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="popular-number">3.</span>
+                            <img src="/placeholder.svg?height=60&width=60" alt="Popular">
+                            <div class="popular-content">
+                                <h4>Pellentesque lorem vulputate</h4>
+                                <div class="meta">2 DAYS AGO • 156 VIEWS</div>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="sidebar-section">
+                    <h3>● SEARCH</h3>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search...">
+                        <button>SEARCH</button>
+                    </div>
+                </section>
+
+                <section class="sidebar-section">
+                    <h3>● TRENDING</h3>
+                    <img src="/placeholder.svg?height=200&width=300" alt="Trending" style="width: 100%; margin-bottom: 15px;">
+                    <h4>Non agente in lorem ipsum dolor sit amet consectetur</h4>
+                    <div class="meta">2 DAYS AGO • 234 VIEWS</div>
+                </section>
+
+                <section class="sidebar-section">
+                    <h3>● TAGS CLOUD</h3>
+                    <div class="tags">
+                        <a href="#" class="tag">Business</a>
+                        <a href="#" class="tag">Technology</a>
+                        <a href="#" class="tag">Sport</a>
+                        <a href="#" class="tag">Art</a>
+                        <a href="#" class="tag">Lifestyle</a>
+                        <a href="#" class="tag">Three</a>
+                        <a href="#" class="tag">Photography</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>● MOST COMMENTS</h4>
+                    <ul>
+                        <li><a href="#">Tristique adipiscing mollis orci</a></li>
+                        <li><a href="#">Aliquam sed lorem vitae</a></li>
+                        <li><a href="#">Duis in elit cras ullamcorper</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>● LATEST</h4>
+                    <ul>
+                        <li><a href="#">Magna aliqua ut enim ad</a></li>
+                        <li><a href="#">Magna aliqua ut enim ad</a></li>
+                        <li><a href="#">Magna aliqua ut enim ad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>● CATEGORIES</h4>
+                    <ul>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Environment</a></li>
+                        <li><a href="#">Life style</a></li>
+                        <li><a href="#">Technology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>● INSTAGRAM</h4>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                        <img src="/placeholder.svg?height=50&width=50" alt="Instagram" style="width: 100%; height: 50px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <h2>HELLO WORLD</h2>
+                <p>© Copyright 2024. All rights reserved. Design by AllThemes.com</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
